@@ -1,0 +1,2 @@
+# mailsuite-releases
+Mailsuite releases
