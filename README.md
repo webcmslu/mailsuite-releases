@@ -1,2 +1,2 @@
 # mailsuite-releases
-Mailsuite releases
+Mailsuite downloads and updates
